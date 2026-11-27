@@ -1,0 +1,17 @@
+{
+  "name": "DMA 4273 Makmal Maya Pengimbasan & Pencetakan 3D",
+  "short_name": "DMA 4273 Lab",
+  "description": "Fundamental of Additive Manufacturing (DMA 4273) virtual lab: notes, chapter quizzes, 3D lab room, Kirin Scan Combo and FlashForge Guider II simulators, assessments and rubrics. Ir. Ts. Dr. Muhammad Hafiz HASSAN, USM.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070D1C",
+  "theme_color": "#070D1C",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
